@@ -27,6 +27,34 @@ API REST que permite la gestión de categorías, incluyendo:
 
 Implementa arquitectura **Controller - Service - Repository (CSR)** y almacenamiento en memoria.
 
+### 🔹 Eventix
+Microservicio backend desarrollado como evaluación práctica de la asignatura, orientado a la gestión de eventos.
+
+Este proyecto permite administrar eventos mediante una API REST, incluyendo:
+
+⚙️ Funcionalidades:
+- Registrar nuevos eventos
+- Listar eventos existentes
+- Buscar eventos por ID
+- Buscar eventos por tipo
+- Actualizar eventos
+- Eliminar eventos
+- Validación de datos de entrada
+- Control de IDs duplicados
+
+🟢 Endpoints principales:
+- `POST /api/v1/eventos`
+- `GET /api/v1/eventos`
+- `GET /api/v1/eventos/{id}`
+- `GET /api/v1/eventos/tipo/{tipo}`
+- `PUT /api/v1/eventos/{id}`
+- `DELETE /api/v1/eventos/{id}`
+
+🚀 Características técnicas:
+- Arquitectura CSR
+- Persistencia en memoria con HashMap
+- Validaciones con `@Valid`, `@NotNull`, `@NotBlank`
+- Respuestas HTTP adecuadas (200, 201, 400, 404)
 ---
 
 ## ⚙️ Tecnologías utilizadas
